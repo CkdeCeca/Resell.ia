@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0c0a08"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#f2ecdc" stroke-width="14"/>
+  <circle cx="340" cy="172" r="58" fill="#f2a93b"/>
+  <text x="340" y="184" font-family="Georgia, serif" font-size="30" font-weight="700" text-anchor="middle" fill="#0c0a08">€</text>
+</svg>
